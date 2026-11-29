@@ -71,6 +71,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [0494-target-sum](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/0494-target-sum/) | Medium |
 | [0835-image-overlap](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/0835-image-overlap/) | Medium |
 | [0860-lemonade-change](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/0860-lemonade-change/) | Easy |
+| [0896-monotonic-array](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/0896-monotonic-array/) | Easy |
 | [0931-minimum-falling-path-sum](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1035-uncrossed-lines](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1035-uncrossed-lines/) | Medium |
