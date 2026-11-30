@@ -109,6 +109,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3925-concatenate-array-with-reverse](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [4020-elevator-requests-i](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/4020-elevator-requests-i/) | Easy |
@@ -266,6 +267,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3925-concatenate-array-with-reverse](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 | [4020-elevator-requests-i](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/4020-elevator-requests-i/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
