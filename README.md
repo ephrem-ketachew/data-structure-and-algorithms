@@ -438,6 +438,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -504,6 +505,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Knapsack Problem
 | Problem Name | Difficulty |
@@ -546,4 +548,16 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 <!---LeetCode Topics End-->
