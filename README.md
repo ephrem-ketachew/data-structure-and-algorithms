@@ -135,6 +135,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [0696-count-binary-substrings](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/0696-count-binary-substrings/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -181,6 +182,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
