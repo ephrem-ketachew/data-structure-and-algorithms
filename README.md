@@ -181,6 +181,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [2409-count-days-spent-together](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/2409-count-days-spent-together/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String Matching
@@ -272,6 +273,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3925-concatenate-array-with-reverse](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 | [4020-elevator-requests-i](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/4020-elevator-requests-i/) | Easy |
 ## Dynamic Programming
@@ -391,6 +393,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1249-minimum-remove-to-make-valid-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
