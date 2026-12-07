@@ -228,6 +228,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [1352-product-of-the-last-k-numbers](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1688-count-of-matches-in-tournament](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/1688-count-of-matches-in-tournament/) | Easy |
+| [2119-a-number-after-a-double-reversal](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [2409-count-days-spent-together](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/2409-count-days-spent-together/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [3360-stone-removal-game](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3360-stone-removal-game/) | Easy |
