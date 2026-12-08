@@ -240,6 +240,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3886-sum-of-sortable-integers/) | Hard |
+| [3959-check-good-integer](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3959-check-good-integer/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -279,6 +280,7 @@ This path is often a solo grind, but it's more rewarding when shared. If you're 
 | [3498-reverse-degree-of-a-string](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3925-concatenate-array-with-reverse](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3925-concatenate-array-with-reverse/) | Easy |
+| [3959-check-good-integer](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/3959-check-good-integer/) | Easy |
 | [4020-elevator-requests-i](https://github.com/ephrem-ketachew/data-structure-and-algorithms/tree/main/4020-elevator-requests-i/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
